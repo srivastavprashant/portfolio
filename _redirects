@@ -1,0 +1,13 @@
+# Cloudflare Pages Redirects Configuration
+# This file configures URL redirects and rewrites
+
+# SPA fallback - if a route doesn't exist, serve index.html
+# This is useful for client-side routing if needed in the future
+# Currently not needed as we have static pages, but good to have
+
+# 404 handling - serve custom 404 page if it exists
+# /404.html 404
+
+# Redirect old URLs if needed (examples)
+# /old-path /new-path 301
+# /blog/* /projects/:splat 301

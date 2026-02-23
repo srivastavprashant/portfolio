@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebSocket Animation Test</title>
+  <link rel="stylesheet" href="/src/styles/main.css">
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: #1e293b;
+      color: white;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    .container {
+      text-align: center;
+      padding: 2rem;
+    }
+    .animation-demo {
+      margin: 2rem 0;
+      padding: 2rem;
+      background: #334155;
+      border-radius: 8px;
+    }
+    h1 {
+      color: #10b981;
+      margin-bottom: 1rem;
+    }
+    .description {
+      color: #94a3b8;
+      margin-bottom: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>WebSocket Pulse Animation Test</h1>
+    <p class="description">
+      This animation demonstrates bidirectional communication with pulses traveling in both directions.<br>
+      Animation cycle: 2 seconds | Properties: opacity and transform
+    </p>
+    <div class="animation-demo">
+      <div id="websocket-container"></div>
+    </div>
+    <p class="description">
+      ✓ Bidirectional pulse effect<br>
+      ✓ CSS animation for opacity and transform<br>
+      ✓ 2 second animation cycle
+    </p>
+  </div>
+
+  <script type="module">
+    import { createWebSocketPulse } from './src/animations/tech-animations.js';
+    
+    const container = document.getElementById('websocket-container');
+    const animation = createWebSocketPulse();
+    container.appendChild(animation);
+  </script>
+</body>
+</html>
